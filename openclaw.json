@@ -1,0 +1,380 @@
+{
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "359d392f5ef30b341416d4d4a9ca76d19324d0325012f689"
+    },
+    "mode": "local"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.5.12",
+    "lastTouchedAt": "2026-06-09T04:56:16.980Z"
+  },
+  "plugins": {
+    "entries": {
+      "feishu": {
+        "enabled": true
+      },
+      "openai": {
+        "enabled": true
+      },
+      "deepseek": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "feishu": {
+      "appId": "cli_aa8ec67541f85be9",
+      "appSecret": "yay3ChMUy7KCiqjDyEUs8cjXRoZYl1EU",
+      "enabled": true,
+      "requireMention": true,
+      "accounts": {
+        "default": {
+          "dmPolicy": "open",
+          "groupPolicy": "open",
+          "allowFrom": [
+            "*"
+          ]
+        },
+        "jishuguwen": {
+          "enabled": true,
+          "appId": "cli_aa8f0b05923adbdf",
+          "appSecret": "Xgjg8sx48ESiXpdVm9IE4RLBL0ynpDc7",
+          "dmPolicy": "open",
+          "allowFrom": [
+            "*"
+          ],
+          "groupPolicy": "open"
+        },
+        "zhiliangguanwen": {
+          "appId": "cli_aa8f5ebc93b89cb1",
+          "dmPolicy": "open",
+          "appSecret": "9pgId860nfPDbIYkB2yTqeSPsEC46d2M",
+          "enabled": true,
+          "allowFrom": [
+            "*"
+          ],
+          "groupPolicy": "open"
+        },
+        "shengchandiaodu": {
+          "appId": "cli_aa8c282f37fa9be9",
+          "appSecret": "QvXXxedP2isE0EBq7tLMDg3o4PAeR8th",
+          "enabled": true,
+          "dmPolicy": "open",
+          "allowFrom": [
+            "*"
+          ],
+          "groupPolicy": "open"
+        },
+        "caiwuzhushou": {
+          "appId": "cli_aa8c1683bf789bb5",
+          "appSecret": "PGtNdAuy0RfmLVgxFipe7edYh2FXlTgC",
+          "enabled": true,
+          "dmPolicy": "open",
+          "allowFrom": [
+            "*"
+          ],
+          "groupPolicy": "open"
+        }
+      }
+    }
+  },
+  "messages": {
+    "groupChat": {
+      "visibleReplies": "automatic"
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "deepseek": {
+        "baseUrl": "https://api.deepseek.com",
+        "apiKey": "sk-921b607a61ec430188d73126f777bbb5",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "deepseek-chat",
+            "name": "DeepSeek Chat",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "contextWindow": 128000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "skills": {
+    "entries": {
+      "1password": {
+        "enabled": false
+      },
+      "apple-notes": {
+        "enabled": false
+      },
+      "apple-reminders": {
+        "enabled": false
+      },
+      "bear-notes": {
+        "enabled": false
+      },
+      "blogwatcher": {
+        "enabled": false
+      },
+      "blucli": {
+        "enabled": false
+      },
+      "bluebubbles": {
+        "enabled": false
+      },
+      "camsnap": {
+        "enabled": false
+      },
+      "clawhub": {
+        "enabled": false
+      },
+      "coding-agent": {
+        "enabled": false
+      },
+      "discord": {
+        "enabled": false
+      },
+      "eightctl": {
+        "enabled": false
+      },
+      "gemini": {
+        "enabled": false
+      },
+      "gh-issues": {
+        "enabled": false
+      },
+      "gifgrep": {
+        "enabled": false
+      },
+      "github": {
+        "enabled": false
+      },
+      "gog": {
+        "enabled": false
+      },
+      "goplaces": {
+        "enabled": false
+      },
+      "himalaya": {
+        "enabled": false
+      },
+      "imsg": {
+        "enabled": false
+      },
+      "mcporter": {
+        "enabled": false
+      },
+      "model-usage": {
+        "enabled": false
+      },
+      "nano-pdf": {
+        "enabled": false
+      },
+      "notion": {
+        "enabled": false
+      },
+      "obsidian": {
+        "enabled": false
+      },
+      "openai-whisper": {
+        "enabled": false
+      },
+      "openai-whisper-api": {
+        "enabled": false
+      },
+      "openhue": {
+        "enabled": false
+      },
+      "oracle": {
+        "enabled": false
+      },
+      "ordercli": {
+        "enabled": false
+      },
+      "peekaboo": {
+        "enabled": false
+      },
+      "sag": {
+        "enabled": false
+      },
+      "session-logs": {
+        "enabled": false
+      },
+      "sherpa-onnx-tts": {
+        "enabled": false
+      },
+      "slack": {
+        "enabled": false
+      },
+      "songsee": {
+        "enabled": false
+      },
+      "sonoscli": {
+        "enabled": false
+      },
+      "spotify-player": {
+        "enabled": false
+      },
+      "summarize": {
+        "enabled": false
+      },
+      "suda-order-filler": {
+        "enabled": true
+      },
+      "things-mac": {
+        "enabled": false
+      },
+      "tmux": {
+        "enabled": false
+      },
+      "trello": {
+        "enabled": false
+      },
+      "video-frames": {
+        "enabled": false
+      },
+      "voice-call": {
+        "enabled": false
+      },
+      "wacli": {
+        "enabled": false
+      },
+      "xurl": {
+        "enabled": false
+      },
+      "gws-docs": {
+        "enabled": false
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-06-09T04:56:16.320Z",
+    "lastRunVersion": "2026.5.12",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "commands": {
+    "ownerAllowFrom": [
+      "feishu:ou_d95816bef30c99518a2b90a493756cb9",
+      "feishu:ou_0ddf350fe3b906581c6ad4cfe50da4bb",
+      "feishu:ou_4882a958abc2a21df2335a08f2dacdc5",
+      "feishu:ou_9b2726a380da2e99415adad7198b8658"
+    ]
+  },
+  "auth": {
+    "profiles": {
+      "openai:manual": {
+        "provider": "openai",
+        "mode": "token"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "deepseek/deepseek-chat"
+      },
+      "models": {
+        "deepseek/deepseek-chat": {}
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "subagents": {
+          "allowAgents": [
+            "tech-ai",
+            "quality-ai",
+            "production-ai",
+            "finance-ai"
+          ]
+        }
+      },
+      {
+        "id": "tech-ai",
+        "name": "tech-ai",
+        "workspace": "C:\\Users\\33693\\tech-ai",
+        "agentDir": "C:\\Users\\33693\\.openclaw\\agents\\tech-ai\\agent",
+        "model": "deepseek/deepseek-chat",
+        "identity": {
+          "name": "技术AI"
+        }
+      },
+      {
+        "id": "quality-ai",
+        "name": "quality-ai",
+        "workspace": "C:\\Users\\33693\\quality-ai",
+        "agentDir": "C:\\Users\\33693\\.openclaw\\agents\\quality-ai\\agent",
+        "model": "deepseek/deepseek-chat",
+        "identity": {
+          "name": "质量AI"
+        }
+      },
+      {
+        "id": "production-ai",
+        "name": "production-ai",
+        "workspace": "C:\\Users\\33693\\production-ai",
+        "agentDir": "C:\\Users\\33693\\.openclaw\\agents\\production-ai\\agent",
+        "model": "deepseek/deepseek-chat",
+        "identity": {
+          "name": "生产调度"
+        }
+      },
+      {
+        "id": "finance-ai",
+        "name": "finance-ai",
+        "workspace": "C:\\Users\\33693\\finance-ai",
+        "agentDir": "C:\\Users\\33693\\.openclaw\\agents\\finance-ai\\agent",
+        "model": "deepseek/deepseek-chat",
+        "identity": {
+          "name": "财务助手"
+        }
+      }
+    ]
+  },
+  "bindings": [
+    {
+      "type": "route",
+      "agentId": "tech-ai",
+      "match": {
+        "channel": "feishu",
+        "accountId": "jishuguwen"
+      }
+    },
+    {
+      "type": "route",
+      "agentId": "quality-ai",
+      "match": {
+        "channel": "feishu",
+        "accountId": "zhiliangguanwen"
+      }
+    },
+    {
+      "type": "route",
+      "agentId": "production-ai",
+      "match": {
+        "channel": "feishu",
+        "accountId": "shengchandiaodu"
+      }
+    },
+    {
+      "type": "route",
+      "agentId": "finance-ai",
+      "match": {
+        "channel": "feishu",
+        "accountId": "caiwuzhushou"
+      }
+    }
+  ],
+  "session": {
+    "dmScope": "per-channel-peer"
+  }
+}

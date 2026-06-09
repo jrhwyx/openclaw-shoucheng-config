@@ -1,0 +1,1 @@
+[System.IO.File]::WriteAllText('C:\Users\33693\.openclaw\skills\rpa-hede-workflow.ps1', [System.IO.File]::ReadAllText('C:\Users\33693\.openclaw\skills\rpa-hede-workflow.ps1', [System.Text.Encoding]::UTF8), [System.Text.UTF8Encoding]::new($true))

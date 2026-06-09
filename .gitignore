@@ -1,0 +1,56 @@
+# Secrets & credentials
+openclaw.json
+credentials/
+exec-approvals.json
+
+# Runtime data
+memory/
+logs/
+cron/
+delivery-queue/
+session-delivery-queue/
+devices/
+feishu/
+media/
+workspace/
+workspace-main/
+flows/
+completions/
+canvas/
+browser/
+.agent-browser/
+
+# DB files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite.tmp-*
+
+# Caches & installs
+npm/
+plugins/
+.browser/
+
+# Agent runtime
+agents/
+subagents/
+tasks/
+identity/
+
+# Backups
+*.bak
+*.bak.*
+*.clobbered.*
+*.rejected.*
+openclaw.json.last-good
+
+# Runtime handoff
+gateway-supervisor-restart-handoff.json
+
+# Session data
+*-session.json
+*-session-*.json
+
+# Temp
+*.tmp
+*.log
